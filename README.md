@@ -1,7 +1,7 @@
 # Лабораторная работа 1. Анализ Big Data-сценариев
 
 Студент: Билле Никита Андреевич, группа ПИм-251.  
-Вариант: 7, последняя цифра логина ЭИОС `stud67247`.
+Вариант: 7.
 
 Датасет: Energy Consumption. Публичный источник той же темы — [UCI Individual household electric power consumption](https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption). Файлов данных в репозитории нет: `notebook.ipynb` строит пилот в памяти (seed 67247) и масштабирует расчёт на 200 000 счётчиков.
 
